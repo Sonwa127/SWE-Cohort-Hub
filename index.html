@@ -48,6 +48,13 @@ html,body{margin:0}body{background:var(--color-bg);color:var(--color-fg);padding
 .gq-card .gq-note{color:var(--color-fg-muted)}
 #cos101{border-top-color:var(--c-blue)}#cos101 h2{color:var(--c-blue)}
 #cos101 .gq-topic summary{background:var(--c-blue-bg);color:var(--c-blue)}#cos101 .gq-count{background:var(--c-blue)}#cos101 .gq-num{background:var(--c-blue-bg);color:var(--c-blue)}#cos101 .gq-all-icon{background:var(--c-blue)}
+#mth101{border-top-color:var(--c-amber)}#mth101 h2{color:var(--c-amber)}
+#mth101 .gq-topic summary{background:var(--c-amber-bg);color:var(--c-amber)}#mth101 .gq-count{background:var(--c-amber)}#mth101 .gq-num{background:var(--c-amber-bg);color:var(--c-amber)}#mth101 .gq-all-icon{background:var(--c-amber)}
+#phy101{border-top-color:var(--c-green)}#phy101 h2{color:var(--c-green)}
+#phy101 .gq-topic summary{background:var(--c-green-bg);color:var(--c-green)}#phy101 .gq-count{background:var(--c-green)}#phy101 .gq-num{background:var(--c-green-bg);color:var(--c-green)}#phy101 .gq-all-icon{background:var(--c-green)}
+#gst127{border-top-color:var(--c-rose)}#gst127 h2{color:var(--c-rose)}
+#gst127 .gq-topic summary{background:var(--c-rose-bg);color:var(--c-rose)}#gst127 .gq-count{background:var(--c-rose)}#gst127 .gq-num{background:var(--c-rose-bg);color:var(--c-rose)}#gst127 .gq-all-icon{background:var(--c-rose)}
+.gq-plain{margin:0;font-weight:400;line-height:1.5}.gq-plain strong{font-weight:700}
 </style><style id="aoc-css">
 #aoc .aoc-list{display:grid;gap:.75rem;margin:.75rem 0 0;padding:0;list-style:none}
 #aoc .aoc-item{border:1px solid var(--c-border,rgba(128,128,128,.3));border-radius:12px;padding:.8rem 1rem;min-width:0}
@@ -213,11 +220,1006 @@ html,body{margin:0}body{background:var(--color-bg);color:var(--color-fg);padding
     <p class="ch-note">What your lecturers said to focus on. Study these first.</p>
     <ul class="aoc-list">
       <li class="aoc-item"><h3>STA 111 Descriptive Statistics</h3><p>Weeks 1 to 9.</p></li>
-      <li class="aoc-item"><h3>PHY 101 General Physics I</h3><p>Weeks 1 to 5 and week 8.</p><a class="aoc-file" href="PHY-101-Revision-Nov-2026.pdf" target="_blank" rel="noopener noreferrer">Revision slides (PDF)</a></li>
+      <li class="aoc-item"><h3>PHY 101 General Physics I</h3><p>Weeks 1 to 5 and week 8.</p><a class="aoc-file" href="#phy101">Questions and answers</a></li>
       <li class="aoc-item"><h3>PHY 107 General Practical Physics I</h3><p>Weeks 1, 2, 3, 6, 10 and 12.</p><p>The instructor stressed uncertainty and error analysis.</p></li>
-      <li class="aoc-item"><h3>MTH 101 Elementary Mathematics I</h3><p>60 exam preparation questions.</p><a class="aoc-file" href="MTH-101-Exam-Preparation-60-Questions.pdf" target="_blank" rel="noopener noreferrer">Question slides (PDF)</a></li>
-      <li class="aoc-item"><h3>GST 127 Environment and Sustainability</h3><ul><li>Renewable and non-renewable energy</li><li>Pre-industrial evolution</li><li>Industrial evolution</li><li>Industrial ecology and the closed loop idea</li><li>Environmental hazards: read about carcinogens, mutagens and similar</li></ul><a class="aoc-file" href="GST-127-Environment-and-Sustainability-Questions.pdf" target="_blank" rel="noopener noreferrer">Question slides (PDF)</a></li>
+      <li class="aoc-item"><h3>MTH 101 Elementary Mathematics I</h3><p>60 exam preparation questions.</p><a class="aoc-file" href="#mth101">Questions and answers</a></li>
+      <li class="aoc-item"><h3>GST 127 Environment and Sustainability</h3><ul><li>Renewable and non-renewable energy</li><li>Pre-industrial evolution</li><li>Industrial evolution</li><li>Industrial ecology and the closed loop idea</li><li>Environmental hazards: read about carcinogens, mutagens and similar</li></ul><a class="aoc-file" href="#gst127">Questions and answers</a></li>
     </ul>
+  </section>
+
+  <section class="ch-card gq-card" id="mth101">
+    <details class="gq-all"><summary class="gq-all-sum"><span class="gq-all-title"><h2>MTH 101 areas of concentration</h2><span class="gq-all-sub">60 practice questions with answers. Tap to open</span></span><span class="gq-all-icon" aria-hidden="true"></span></summary><div class="gq-all-body">
+    <p class="ch-note">Elementary Mathematics I. 60 exam preparation questions with the answers and working from the lecturer's slides.</p>
+    <div class="gq-bar"><button type="button" class="ch-act gq-toggle" aria-pressed="false">Hide answers to practise</button><a class="ch-act is-main" href="MTH-101-Exam-Preparation-60-Questions.pdf" target="_blank" rel="noopener noreferrer">Download the slides (PDF)</a></div>
+    <div class="gq-topics">
+      <details class="gq-topic"><summary><span class="gq-name">Week 1: Set Theory</span><span class="gq-count">10</span></summary><div class="gq-list">
+        <article class="gq"><div class="gq-head"><span class="gq-num">1</span><p class="gq-q">If A = {1, 2, 3, 4} and B = {3, 4, 5, 6}, ﬁnd A ∪ B.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>{1, 2, 3, 4, 5, 6}</span></li>
+          <li class="gq-opt"><b>B</b><span>{3, 4}</span></li>
+          <li class="gq-opt"><b>C</b><span>{1, 2, 5, 6}</span></li>
+          <li class="gq-opt"><b>D</b><span>{1, 2, 3, 4}</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: A ∪ B contains every element in A or in B; List each element once: 1, 2, 3, 4, 5, 6; A ∪ B = {1, 2, 3, 4, 5, 6}</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">2</span><p class="gq-q">If A = {1, 2, 3, 4} and B = {3, 4, 5, 6}, ﬁnd A ∩ B.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>{1, 2}</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>{3, 4}</span></li>
+          <li class="gq-opt"><b>C</b><span>{5, 6}</span></li>
+          <li class="gq-opt"><b>D</b><span>{1, 2, 3, 4, 5, 6}</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: A ∩ B contains the elements in both A and B; 3 and 4 are in both sets; A ∩ B = {3, 4}</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">3</span><p class="gq-q">If A = {1, 2, 3, 4} and B = {3, 4, 5, 6}, ﬁnd A − B.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>{5, 6}</span></li>
+          <li class="gq-opt"><b>B</b><span>{3, 4}</span></li>
+          <li class="gq-opt is-ans"><b>C</b><span>{1, 2}</span></li>
+          <li class="gq-opt"><b>D</b><span>{1, 2, 5, 6}</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: A − B contains elements of A that are not in B; Remove 3 and 4 from A; A − B = {1, 2}</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">4</span><p class="gq-q">How many subsets does a set with 3 elements have?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>3</span></li>
+          <li class="gq-opt"><b>B</b><span>6</span></li>
+          <li class="gq-opt"><b>C</b><span>9</span></li>
+          <li class="gq-opt is-ans"><b>D</b><span>8</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: A set with n elements has 2ⁿ subsets; n = 3 ⇒ 2³ = 8; (including ∅ and the set itself)</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">5</span><p class="gq-q">If U = {1, 2, 3, …, 10} and A = {2, 4, 6, 8, 10}, ﬁnd the complement A′.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>{1, 3, 5, 7, 9}</span></li>
+          <li class="gq-opt"><b>B</b><span>{2, 4, 6, 8, 10}</span></li>
+          <li class="gq-opt"><b>C</b><span>{1, 2, 3, 4, 5}</span></li>
+          <li class="gq-opt"><b>D</b><span>∅</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: A′ contains the elements of U that are not in A; Remove the even numbers from U; A′ = {1, 3, 5, 7, 9}</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">6</span><p class="gq-q">If n(A) = 12, n(B) = 8 and n(A ∩ B) = 5, ﬁnd n(A ∪ B).</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>20</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>15</span></li>
+          <li class="gq-opt"><b>C</b><span>25</span></li>
+          <li class="gq-opt"><b>D</b><span>3</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: n(A ∪ B) = n(A) + n(B) − n(A ∩ B); = 12 + 8 − 5; = 15</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">7</span><p class="gq-q">Which of the following is the empty set?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>{0}</span></li>
+          <li class="gq-opt"><b>B</b><span>{∅}</span></li>
+          <li class="gq-opt is-ans"><b>C</b><span>{}</span></li>
+          <li class="gq-opt"><b>D</b><span>{1}</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: The empty set has no elements: { } or ∅; {0} contains the element 0; {∅} contains one element (the set ∅); So { } is the empty set</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">8</span><p class="gq-q">Which of the following is a subset of {a, b, c}?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>{a, d}</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>{a, c}</span></li>
+          <li class="gq-opt"><b>C</b><span>{d}</span></li>
+          <li class="gq-opt"><b>D</b><span>{a, b, c, d}</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: A subset can only use elements of {a, b, c}; d is not in {a, b, c}, so A, C and D fail; {a, c} ⊆ {a, b, c}</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">9</span><p class="gq-q">In a class of 30 students, 18 like Maths, 15 like English and 7 like both. How many like at least one of the two subjects?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>33</span></li>
+          <li class="gq-opt"><b>B</b><span>30</span></li>
+          <li class="gq-opt"><b>C</b><span>23</span></li>
+          <li class="gq-opt is-ans"><b>D</b><span>26</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: n(M ∪ E) = n(M) + n(E) − n(M ∩ E); = 18 + 15 − 7; = 26</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">10</span><p class="gq-q">Find the number of elements in A = {x : x is a vowel in the English alphabet}.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>5</span></li>
+          <li class="gq-opt"><b>B</b><span>4</span></li>
+          <li class="gq-opt"><b>C</b><span>6</span></li>
+          <li class="gq-opt"><b>D</b><span>26</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: The vowels are a, e, i, o, u; n(A) = 5</span></div>
+      </article>
+      </div></details>
+      <details class="gq-topic"><summary><span class="gq-name">Week 3: Theory of Quadratics</span><span class="gq-count">10</span></summary><div class="gq-list">
+        <article class="gq"><div class="gq-head"><span class="gq-num">11</span><p class="gq-q">Find the sum of the roots of x² − 7x + 10 = 0.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>−7</span></li>
+          <li class="gq-opt"><b>B</b><span>10</span></li>
+          <li class="gq-opt is-ans"><b>C</b><span>7</span></li>
+          <li class="gq-opt"><b>D</b><span>−10</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: For ax² + bx + c = 0, sum of roots = −b/a; a = 1, b = −7; Sum = −(−7)/1 = 7</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">12</span><p class="gq-q">Find the product of the roots of 2x² − 5x + 3 = 0.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>3/2</span></li>
+          <li class="gq-opt"><b>B</b><span>5/2</span></li>
+          <li class="gq-opt"><b>C</b><span>−3/2</span></li>
+          <li class="gq-opt"><b>D</b><span>2/3</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: Product of roots = c/a; a = 2, c = 3; Product = 3/2</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">13</span><p class="gq-q">Find the discriminant of x² + 4x + 4 = 0.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>32</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>0</span></li>
+          <li class="gq-opt"><b>C</b><span>−16</span></li>
+          <li class="gq-opt"><b>D</b><span>8</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: Discriminant D = b² − 4ac; = 4² − 4(1)(4); = 16 − 16 = 0</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">14</span><p class="gq-q">What is the nature of the roots of x² + x + 1 = 0?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>Two distinct real roots</span></li>
+          <li class="gq-opt"><b>B</b><span>Two equal real roots</span></li>
+          <li class="gq-opt is-ans"><b>C</b><span>No real roots</span></li>
+          <li class="gq-opt"><b>D</b><span>One real root only</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: D = b² − 4ac = 1² − 4(1)(1) = −3; D &lt; 0 ⇒ no real roots; (the roots are complex)</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">15</span><p class="gq-q">If α and β are the roots of x² − 5x + 6 = 0, ﬁnd α + β + αβ.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>11</span></li>
+          <li class="gq-opt"><b>B</b><span>1</span></li>
+          <li class="gq-opt"><b>C</b><span>−11</span></li>
+          <li class="gq-opt"><b>D</b><span>30</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: α + β = −b/a = 5; αβ = c/a = 6; α + β + αβ = 5 + 6 = 11</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">16</span><p class="gq-q">Which quadratic equation has roots 2 and 3?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>x² + 5x + 6 = 0</span></li>
+          <li class="gq-opt"><b>B</b><span>x² − 5x − 6 = 0</span></li>
+          <li class="gq-opt is-ans"><b>C</b><span>x² − 5x + 6 = 0</span></li>
+          <li class="gq-opt"><b>D</b><span>x² − 6x + 5 = 0</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: x² − (sum of roots)x + (product of roots) = 0; Sum = 2 + 3 = 5, product = 2 × 3 = 6; x² − 5x + 6 = 0</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">17</span><p class="gq-q">For what value of k does x² + 6x + k = 0 have equal roots?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>6</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>9</span></li>
+          <li class="gq-opt"><b>C</b><span>12</span></li>
+          <li class="gq-opt"><b>D</b><span>36</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: Equal roots ⇒ D = b² − 4ac = 0; 6² − 4(1)(k) = 0 ⇒ 36 − 4k = 0; k=9</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">18</span><p class="gq-q">Solve x² − 9 = 0.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>x = 3 only</span></li>
+          <li class="gq-opt"><b>B</b><span>x=9</span></li>
+          <li class="gq-opt is-ans"><b>C</b><span>x = ±3</span></li>
+          <li class="gq-opt"><b>D</b><span>x = ±9</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: x² = 9; x = ±√9; x = 3 or x = −3</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">19</span><p class="gq-q">If x = 2 is a root of x² − 5x + k = 0, ﬁnd k.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>6</span></li>
+          <li class="gq-opt"><b>B</b><span>−6</span></li>
+          <li class="gq-opt"><b>C</b><span>10</span></li>
+          <li class="gq-opt"><b>D</b><span>3</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: Substitute x = 2:; 2² − 5(2) + k = 0 ⇒ 4 − 10 + k = 0; k=6</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">20</span><p class="gq-q">Find the x-coordinate of the turning point of y = x² − 4x + 3.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>−2</span></li>
+          <li class="gq-opt"><b>B</b><span>4</span></li>
+          <li class="gq-opt"><b>C</b><span>3</span></li>
+          <li class="gq-opt is-ans"><b>D</b><span>2</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: Turning point at x = −b/2a; a = 1, b = −4; x = 4/2 = 2</span></div>
+      </article>
+      </div></details>
+      <details class="gq-topic"><summary><span class="gq-name">Week 10: Complex Numbers</span><span class="gq-count">10</span></summary><div class="gq-list">
+        <article class="gq"><div class="gq-head"><span class="gq-num">21</span><p class="gq-q">What is the value of i², where i = √−1?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>1</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>−1</span></li>
+          <li class="gq-opt"><b>C</b><span>i</span></li>
+          <li class="gq-opt"><b>D</b><span>0</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: By deﬁnition i = √−1; i² = (√−1)² = −1</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">22</span><p class="gq-q">Simplify (3 + 2i) + (1 − 5i).</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>4 − 3i</span></li>
+          <li class="gq-opt"><b>B</b><span>4 + 7i</span></li>
+          <li class="gq-opt"><b>C</b><span>2 + 7i</span></li>
+          <li class="gq-opt"><b>D</b><span>3 − 10i</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: Add real parts: 3 + 1 = 4; Add imaginary parts: 2i − 5i = −3i</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">23</span><p class="gq-q">Simplify (2 + i)(3 − i).</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>6−i</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>7+i</span></li>
+          <li class="gq-opt"><b>C</b><span>5+i</span></li>
+          <li class="gq-opt"><b>D</b><span>7−i</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: Expand: 6 − 2i + 3i − i²; = 6 + i − (−1); =7+i</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">24</span><p class="gq-q">Find the conjugate of z = 4 − 7i.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>−4 + 7i</span></li>
+          <li class="gq-opt"><b>B</b><span>−4 − 7i</span></li>
+          <li class="gq-opt is-ans"><b>C</b><span>4 + 7i</span></li>
+          <li class="gq-opt"><b>D</b><span>7 − 4i</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: The conjugate of a + bi is a − bi; Change the sign of the imaginary part only; Conjugate = 4 + 7i</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">25</span><p class="gq-q">Find the modulus |z| of z = 3 + 4i.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>7</span></li>
+          <li class="gq-opt"><b>B</b><span>25</span></li>
+          <li class="gq-opt"><b>C</b><span>1</span></li>
+          <li class="gq-opt is-ans"><b>D</b><span>5</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: |a + bi| = √(a² + b²); = √(3² + 4²) = √(9 + 16); = √25 = 5</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">26</span><p class="gq-q">What is the real part of z = 5 − 2i?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>5</span></li>
+          <li class="gq-opt"><b>B</b><span>−2</span></li>
+          <li class="gq-opt"><b>C</b><span>2</span></li>
+          <li class="gq-opt"><b>D</b><span>3</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: z = a + bi has real part a; Here a = 5 (and imaginary part −2); Re(z) = 5</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">27</span><p class="gq-q">What is the value of i³?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>i</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>−i</span></li>
+          <li class="gq-opt"><b>C</b><span>1</span></li>
+          <li class="gq-opt"><b>D</b><span>−1</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: i³ = i² · i; = (−1) · i; = −i</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">28</span><p class="gq-q">Solve x² + 4 = 0.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>x = ±2</span></li>
+          <li class="gq-opt"><b>B</b><span>x = ±4i</span></li>
+          <li class="gq-opt is-ans"><b>C</b><span>x = ±2i</span></li>
+          <li class="gq-opt"><b>D</b><span>x = ±4</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: x² = −4; x = ±√−4 = ±√4 · √−1; x = ±2i</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">29</span><p class="gq-q">Simplify (5 + 3i) − (2 + 7i).</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>3 + 10i</span></li>
+          <li class="gq-opt"><b>B</b><span>7 − 4i</span></li>
+          <li class="gq-opt"><b>C</b><span>3 + 4i</span></li>
+          <li class="gq-opt is-ans"><b>D</b><span>3 − 4i</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: Subtract real parts: 5 − 2 = 3; Subtract imaginary parts: 3i − 7i = −4i</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">30</span><p class="gq-q">Find the principal argument of z = 1 + i.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>π/4</span></li>
+          <li class="gq-opt"><b>B</b><span>π/2</span></li>
+          <li class="gq-opt"><b>C</b><span>π/3</span></li>
+          <li class="gq-opt"><b>D</b><span>π</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: z is in the ﬁrst quadrant (1, 1); tan θ = 1/1 = 1; θ = π/4</span></div>
+      </article>
+      </div></details>
+      <details class="gq-topic"><summary><span class="gq-name">Week 2: Real Numbers &amp; Polynomials</span><span class="gq-count">5</span></summary><div class="gq-list">
+        <article class="gq"><div class="gq-head"><span class="gq-num">31</span><p class="gq-q">Which of the following numbers is irrational?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>1/2</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>√2</span></li>
+          <li class="gq-opt"><b>C</b><span>0.75</span></li>
+          <li class="gq-opt"><b>D</b><span>√9</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: 1/2 and 0.75 = 3/4 are fractions (rational); √9 = 3 is rational; √2 cannot be written as a fraction ⇒ irrational</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">32</span><p class="gq-q">Simplify √50.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>25√2</span></li>
+          <li class="gq-opt"><b>B</b><span>10√5</span></li>
+          <li class="gq-opt is-ans"><b>C</b><span>5√2</span></li>
+          <li class="gq-opt"><b>D</b><span>2√5</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: 50 = 25 × 2; √50 = √25 × √2; = 5√2</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">33</span><p class="gq-q">Find the remainder when P(x) = x² + 3x + 5 is divided by (x − 1).</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>9</span></li>
+          <li class="gq-opt"><b>B</b><span>5</span></li>
+          <li class="gq-opt"><b>C</b><span>3</span></li>
+          <li class="gq-opt"><b>D</b><span>1</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: Remainder theorem: remainder = P(1); P(1) = 1 + 3 + 5; =9</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">34</span><p class="gq-q">Rationalise the denominator of 1/√3.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>3</span></li>
+          <li class="gq-opt"><b>B</b><span>√3</span></li>
+          <li class="gq-opt"><b>C</b><span>1/3</span></li>
+          <li class="gq-opt is-ans"><b>D</b><span>√3/3</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: Multiply top and bottom by √3; 1/√3 × √3/√3 = √3/3</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">35</span><p class="gq-q">What is the degree of the polynomial 4x³ − 2x + 7?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>1</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>3</span></li>
+          <li class="gq-opt"><b>C</b><span>4</span></li>
+          <li class="gq-opt"><b>D</b><span>7</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: The degree is the highest power of x; The highest power is x³; Degree = 3</span></div>
+      </article>
+      </div></details>
+      <details class="gq-topic"><summary><span class="gq-name">Week 4: Quadratic Equations</span><span class="gq-count">5</span></summary><div class="gq-list">
+        <article class="gq"><div class="gq-head"><span class="gq-num">36</span><p class="gq-q">Solve x² − 5x + 6 = 0.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>x = 2 or 3</span></li>
+          <li class="gq-opt"><b>B</b><span>x = −2 or −3</span></li>
+          <li class="gq-opt"><b>C</b><span>x = 1 or 6</span></li>
+          <li class="gq-opt"><b>D</b><span>x = −1 or 6</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: Factorise: (x − 2)(x − 3) = 0; x − 2 = 0 or x − 3 = 0; x = 2 or x = 3</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">37</span><p class="gq-q">Solve x² + 2x − 8 = 0.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>x = −2 or 4</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>x = 2 or −4</span></li>
+          <li class="gq-opt"><b>C</b><span>x = 2 or 4</span></li>
+          <li class="gq-opt"><b>D</b><span>x = 1 or −8</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: Factorise: (x + 4)(x − 2) = 0; x = −4 or x = 2</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">38</span><p class="gq-q">Solve 2x² − 8 = 0.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>x = ±4</span></li>
+          <li class="gq-opt"><b>B</b><span>x=4</span></li>
+          <li class="gq-opt is-ans"><b>C</b><span>x = ±2</span></li>
+          <li class="gq-opt"><b>D</b><span>x = 2 only</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: 2x² = 8 ⇒ x² = 4; x = ±2</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">39</span><p class="gq-q">What is the minimum value of y = (x − 3)² + 1?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>3</span></li>
+          <li class="gq-opt"><b>B</b><span>−3</span></li>
+          <li class="gq-opt"><b>C</b><span>0</span></li>
+          <li class="gq-opt is-ans"><b>D</b><span>1</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: (x − 3)² ≥ 0, smallest value 0 at x = 3; Minimum y = 0 + 1 = 1</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">40</span><p class="gq-q">What are the roots of x² − 6x + 9 = 0?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>x = 3 (twice)</span></li>
+          <li class="gq-opt"><b>B</b><span>x = ±3</span></li>
+          <li class="gq-opt"><b>C</b><span>x = −3 (twice)</span></li>
+          <li class="gq-opt"><b>D</b><span>x = 3 or 6</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: x² − 6x + 9 = (x − 3)²; (x − 3)² = 0 ⇒ x = 3; A repeated (equal) root</span></div>
+      </article>
+      </div></details>
+      <details class="gq-topic"><summary><span class="gq-name">Week 5: Logarithms &amp; Exponentials</span><span class="gq-count">5</span></summary><div class="gq-list">
+        <article class="gq"><div class="gq-head"><span class="gq-num">41</span><p class="gq-q">Evaluate log₂ 8.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>2</span></li>
+          <li class="gq-opt"><b>B</b><span>4</span></li>
+          <li class="gq-opt is-ans"><b>C</b><span>3</span></li>
+          <li class="gq-opt"><b>D</b><span>8</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: log₂ 8 asks: 2 to what power gives 8?; 2³ = 8; log₂ 8 = 3</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">42</span><p class="gq-q">Solve 2ˣ = 16.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>4</span></li>
+          <li class="gq-opt"><b>B</b><span>8</span></li>
+          <li class="gq-opt"><b>C</b><span>3</span></li>
+          <li class="gq-opt"><b>D</b><span>2</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: 16 = 2⁴; 2ˣ = 2⁴ ⇒ x = 4</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">43</span><p class="gq-q">Evaluate log₁₀ 1000.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>2</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>3</span></li>
+          <li class="gq-opt"><b>C</b><span>10</span></li>
+          <li class="gq-opt"><b>D</b><span>100</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: 1000 = 10³; log₁₀ 1000 = 3</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">44</span><p class="gq-q">Simplify log₁₀ 2 + log₁₀ 5.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>log₁₀ 7</span></li>
+          <li class="gq-opt"><b>B</b><span>log₁₀ 3</span></li>
+          <li class="gq-opt"><b>C</b><span>0</span></li>
+          <li class="gq-opt is-ans"><b>D</b><span>1</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: log a + log b = log(ab); = log₁₀(2 × 5) = log₁₀ 10; =1</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">45</span><p class="gq-q">Simplify 3² × 3³.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>3⁶</span></li>
+          <li class="gq-opt"><b>B</b><span>9⁵</span></li>
+          <li class="gq-opt is-ans"><b>C</b><span>3⁵</span></li>
+          <li class="gq-opt"><b>D</b><span>3¹</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: Same base: add the powers; 3² × 3³ = 3²⁺³; = 3⁵ (= 243)</span></div>
+      </article>
+      </div></details>
+      <details class="gq-topic"><summary><span class="gq-name">Week 6: Sequences &amp; Series</span><span class="gq-count">5</span></summary><div class="gq-list">
+        <article class="gq"><div class="gq-head"><span class="gq-num">46</span><p class="gq-q">Find the next term of the sequence 3, 7, 11, 15, …</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>18</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>19</span></li>
+          <li class="gq-opt"><b>C</b><span>20</span></li>
+          <li class="gq-opt"><b>D</b><span>21</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: Common difference d = 7 − 3 = 4; Next term = 15 + 4 = 19</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">47</span><p class="gq-q">Find the 10th term of the arithmetic progression with ﬁrst term a = 2 and common difference d = 3.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>29</span></li>
+          <li class="gq-opt"><b>B</b><span>32</span></li>
+          <li class="gq-opt"><b>C</b><span>30</span></li>
+          <li class="gq-opt"><b>D</b><span>27</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: aₙ = a + (n − 1)d; a₁₀ = 2 + 9 × 3; = 29</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">48</span><p class="gq-q">Find the common ratio of the geometric progression 5, 15, 45, …</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>10</span></li>
+          <li class="gq-opt"><b>B</b><span>5</span></li>
+          <li class="gq-opt is-ans"><b>C</b><span>3</span></li>
+          <li class="gq-opt"><b>D</b><span>1/3</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: r = (second term)/(ﬁrst term); r = 15/5 = 3; (check: 45/15 = 3)</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">49</span><p class="gq-q">Find the sum of the ﬁrst 5 natural numbers, 1 + 2 + 3 + 4 + 5.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>10</span></li>
+          <li class="gq-opt"><b>B</b><span>12</span></li>
+          <li class="gq-opt"><b>C</b><span>20</span></li>
+          <li class="gq-opt is-ans"><b>D</b><span>15</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: Sₙ = n(n + 1)/2; S₅ = 5 × 6/2; = 15</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">50</span><p class="gq-q">Evaluate Σ (k = 1 to 4) 2k.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>8</span></li>
+          <li class="gq-opt"><b>B</b><span>10</span></li>
+          <li class="gq-opt is-ans"><b>C</b><span>20</span></li>
+          <li class="gq-opt"><b>D</b><span>16</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: Write out the terms: 2(1) + 2(2) + 2(3) + 2(4); =2+4+6+8; = 20</span></div>
+      </article>
+      </div></details>
+      <details class="gq-topic"><summary><span class="gq-name">Week 7: AP, GP &amp; Binomial Theorem</span><span class="gq-count">5</span></summary><div class="gq-list">
+        <article class="gq"><div class="gq-head"><span class="gq-num">51</span><p class="gq-q">Find the sum of the ﬁrst 10 terms of the AP 2, 4, 6, 8, …</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>110</span></li>
+          <li class="gq-opt"><b>B</b><span>100</span></li>
+          <li class="gq-opt"><b>C</b><span>120</span></li>
+          <li class="gq-opt"><b>D</b><span>55</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: Sₙ = (n/2)[2a + (n − 1)d], with a = 2, d = 2; S₁₀ = 5[4 + 18]; = 5 × 22 = 110</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">52</span><p class="gq-q">Find the 4th term of the GP 2, 6, 18, …</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>36</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>54</span></li>
+          <li class="gq-opt"><b>C</b><span>72</span></li>
+          <li class="gq-opt"><b>D</b><span>162</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: r = 6/2 = 3; a₄ = ar³ = 2 × 27; = 54</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">53</span><p class="gq-q">Expand (x + 1)².</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>x² + 1</span></li>
+          <li class="gq-opt"><b>B</b><span>x² + x + 1</span></li>
+          <li class="gq-opt is-ans"><b>C</b><span>x² + 2x + 1</span></li>
+          <li class="gq-opt"><b>D</b><span>2x + 1</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: (x + 1)² = (x + 1)(x + 1); = x² + x + x + 1; = x² + 2x + 1</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">54</span><p class="gq-q">Evaluate ⁵C₂.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>5</span></li>
+          <li class="gq-opt"><b>B</b><span>20</span></li>
+          <li class="gq-opt"><b>C</b><span>25</span></li>
+          <li class="gq-opt is-ans"><b>D</b><span>10</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: ⁿCᵣ = n!/[r!(n − r)!]; ⁵C₂ = 5!/(2! × 3!) = 120/(2 × 6); = 10</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">55</span><p class="gq-q">Find the sum to inﬁnity of the GP 8, 4, 2, 1, …</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>14</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>16</span></li>
+          <li class="gq-opt"><b>C</b><span>12</span></li>
+          <li class="gq-opt"><b>D</b><span>∞</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: a = 8, r = 4/8 = 1/2; S∞ = a/(1 − r) = 8/(1/2); = 16</span></div>
+      </article>
+      </div></details>
+      <details class="gq-topic"><summary><span class="gq-name">Week 9: Trigonometric Ratios</span><span class="gq-count">5</span></summary><div class="gq-list">
+        <article class="gq"><div class="gq-head"><span class="gq-num">56</span><p class="gq-q">What is the value of sin 30°?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>1/2</span></li>
+          <li class="gq-opt"><b>B</b><span>√3/2</span></li>
+          <li class="gq-opt"><b>C</b><span>1</span></li>
+          <li class="gq-opt"><b>D</b><span>0</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: Standard value from the 30°–60°–90° triangle; sin 30° = 1/2</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">57</span><p class="gq-q">In a right-angled triangle, the side opposite θ is 3 and the side adjacent to θ is 4. Find tan θ.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>4/3</span></li>
+          <li class="gq-opt"><b>B</b><span>3/5</span></li>
+          <li class="gq-opt is-ans"><b>C</b><span>3/4</span></li>
+          <li class="gq-opt"><b>D</b><span>4/5</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: tan θ = opposite/adjacent; = 3/4</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">58</span><p class="gq-q">What is the value of cos 60°?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>√3/2</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>1/2</span></li>
+          <li class="gq-opt"><b>C</b><span>1</span></li>
+          <li class="gq-opt"><b>D</b><span>0</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: Standard value from the 30°–60°–90° triangle; cos 60° = 1/2</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">59</span><p class="gq-q">Simplify sin²θ + cos²θ.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>0</span></li>
+          <li class="gq-opt"><b>B</b><span>2</span></li>
+          <li class="gq-opt"><b>C</b><span>tan θ</span></li>
+          <li class="gq-opt is-ans"><b>D</b><span>1</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: This is the Pythagorean identity; sin²θ + cos²θ = 1 for every θ</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">60</span><p class="gq-q">In a right-angled triangle, the hypotenuse is 13 and the side opposite θ is 5. Find sin θ.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>5/13</span></li>
+          <li class="gq-opt"><b>B</b><span>12/13</span></li>
+          <li class="gq-opt"><b>C</b><span>5/12</span></li>
+          <li class="gq-opt"><b>D</b><span>13/5</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Working: sin θ = opposite/hypotenuse; = 5/13</span></div>
+      </article>
+      </div></details>
+    </div>
+    </div></details>
+  </section>
+
+  <section class="ch-card gq-card" id="phy101">
+    <details class="gq-all"><summary class="gq-all-sum"><span class="gq-all-title"><h2>PHY 101 areas of concentration</h2><span class="gq-all-sub">28 practice questions with answers. Tap to open</span></span><span class="gq-all-icon" aria-hidden="true"></span></summary><div class="gq-all-body">
+    <p class="ch-note">General Physics I revision (weeks 1 to 5 and 8). Answers are the ones marked on the lecturer's slides, with working added. Answers tagged <strong>check</strong> are less certain.</p>
+    <div class="gq-bar"><button type="button" class="ch-act gq-toggle" aria-pressed="false">Hide answers to practise</button><a class="ch-act is-main" href="PHY-101-Revision-Nov-2026.pdf" target="_blank" rel="noopener noreferrer">Download the slides (PDF)</a></div>
+    <div class="gq-topics">
+      <details class="gq-topic"><summary><span class="gq-name">Revision questions</span><span class="gq-count">28</span></summary><div class="gq-list">
+        <article class="gq"><div class="gq-head"><span class="gq-num">1</span><p class="gq-q">A rabbit runs a distance of 60 meters in 20 s; what is the speed of the rabbit?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>4 m/s</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>3 m/s</span></li>
+          <li class="gq-opt"><b>C</b><span>0.6 m/s</span></li>
+          <li class="gq-opt"><b>D</b><span>0.3 m/s</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Speed = 60 / 20 = 3 m/s.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">2</span><p class="gq-q">The energy E of a particle is expressed in terms of its momentum p and mass m as E = Ap^a m^b, where A is a dimensionless constant. Determine the values of a and b for which the equation is dimensionally correct.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>a=1, b=1</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>a=2, b=-1</span></li>
+          <li class="gq-opt"><b>C</b><span>a=1, b=-1</span></li>
+          <li class="gq-opt"><b>D</b><span>a=2, b=1</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">E is like p squared over m, so a = 2 and b = -1.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">3</span><p class="gq-q">The force F acting on a particle is assumed to depend on the displacement x and the velocity v according to the relation F = k x^a v^b, where k is a dimensionless constant.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>a=1, b=1</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>a=-1, b=2</span></li>
+          <li class="gq-opt"><b>C</b><span>a=-1, b=-2</span></li>
+          <li class="gq-opt"><b>D</b><span>a=-2, b=-1</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-check">check</span><span class="gq-note">This is the answer marked on the slide. The dimensions do not work out cleanly, so ask your lecturer if it comes up.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">4</span><p class="gq-q">A body increases its velocity from 5 m/s to 25 m/s in 4 seconds. What is its acceleration?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>4 m/s²</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>5 m/s²</span></li>
+          <li class="gq-opt"><b>C</b><span>10 m/s²</span></li>
+          <li class="gq-opt"><b>D</b><span>20 m/s²</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">a = (25 - 5) / 4 = 5 m/s².</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">5</span><p class="gq-q">A student walks 15 m east and then 9 m west. What is the student&#x27;s total displacement?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>24 m east</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>6 m east</span></li>
+          <li class="gq-opt"><b>C</b><span>6 m west</span></li>
+          <li class="gq-opt"><b>D</b><span>24 m west</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">15 - 9 = 6 m east.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">6</span><p class="gq-q">A cheetah is crouched 20 m to the east of an observer. At time t = 0 the cheetah begins to run due east toward an antelope that is 50 m to the east of the observer. During the first 2.0 s of the attack, the cheetah&#x27;s coordinate x varies with time according to x = 20 m + (5.0 m/s²)t². Find the average velocity between t1 = 1.0 s and t2 = 2.0 s.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>10 m/s</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>15 m/s</span></li>
+          <li class="gq-opt"><b>C</b><span>20 m/s</span></li>
+          <li class="gq-opt"><b>D</b><span>25 m/s</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">x(1) = 25 m and x(2) = 40 m, so the average velocity is 15 / 1 = 15 m/s.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">7</span><p class="gq-q">A bird is flying due east. Its distance from a tall building is x(t) = 28.0 m + (12.4 m/s)t - (0.0025 m/s³)t³. What is the instantaneous velocity of the bird when t = 5.00 s?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>10.50 m/s</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>12.21 m/s</span></li>
+          <li class="gq-opt"><b>C</b><span>11.35 m/s</span></li>
+          <li class="gq-opt"><b>D</b><span>13.10 m/s</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">v = dx/dt = 12.4 - 0.0075t² = 12.4 - 0.1875 = 12.21 m/s.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">8</span><p class="gq-q">Which of the following is not true for a body at equilibrium?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>ΣFx = 0</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>ΣFx = ma</span></li>
+          <li class="gq-opt"><b>C</b><span>ΣF = 0</span></li>
+          <li class="gq-opt"><b>D</b><span>ΣFy = 0</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">At equilibrium the net force is zero, so ΣFx = ma (with a not zero) does not describe it.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">9</span><p class="gq-q">A crate with mass 32.5 kg initially at rest on a warehouse floor is acted on by a net horizontal force of 140 N. Calculate the acceleration it produces.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>24.3 m/s²</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>4.31 m/s²</span></li>
+          <li class="gq-opt"><b>C</b><span>6.45 m/s²</span></li>
+          <li class="gq-opt"><b>D</b><span>13.6 m/s²</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">a = F / m = 140 / 32.5 = 4.31 m/s².</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">10</span><p class="gq-q">In the diagram below (a block resting on a table), the upward force is referred to as ............ force.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>Tension</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>Normal</span></li>
+          <li class="gq-opt"><b>C</b><span>Spring</span></li>
+          <li class="gq-opt"><b>D</b><span>Gravitational</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">The table pushes up on the block with the normal force.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">11</span><p class="gq-q">A force of 50 N acts on a body at an angle of 60° to the horizontal. If the body moves 8 m horizontally, the work done by the force is:</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>200 J</span></li>
+          <li class="gq-opt"><b>B</b><span>100 J</span></li>
+          <li class="gq-opt"><b>C</b><span>400 J</span></li>
+          <li class="gq-opt"><b>D</b><span>800 J</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">W = F d cos 60° = 50 × 8 × 0.5 = 200 J.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">12</span><p class="gq-q">If 20 joule of work is done by an object in 5 seconds, its power is</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>100 W</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>4 W</span></li>
+          <li class="gq-opt"><b>C</b><span>16 W</span></li>
+          <li class="gq-opt"><b>D</b><span>10 W</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">P = W / t = 20 / 5 = 4 W.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">13</span><p class="gq-q">A machine lifts a load of 200 kg through a vertical height of 15 m in 10 seconds. If g = 10 m/s², the power developed by the machine is:</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>1,500 W</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>3,000 W</span></li>
+          <li class="gq-opt"><b>C</b><span>2,000 W</span></li>
+          <li class="gq-opt"><b>D</b><span>4,000 W</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">P = mgh / t = 200 × 10 × 15 / 10 = 3,000 W.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">14</span><p class="gq-q">A 2 kg body is dropped from a height of 45 m above the ground. Neglecting air resistance, what is its kinetic energy just before hitting the ground? Take g = 10 m/s².</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>450 J</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>900 J</span></li>
+          <li class="gq-opt"><b>C</b><span>600 J</span></li>
+          <li class="gq-opt"><b>D</b><span>1,200 J</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">KE = mgh = 2 × 10 × 45 = 900 J.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">15</span><p class="gq-q">A motor has an input power of 2,500 W and an efficiency of 80%. How long will it take the motor to lift a 400 kg load through a height of 20 m? Take g = 10 m/s².</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>40 s</span></li>
+          <li class="gq-opt"><b>B</b><span>20 s</span></li>
+          <li class="gq-opt"><b>C</b><span>32 s</span></li>
+          <li class="gq-opt"><b>D</b><span>50 s</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Useful power = 0.8 × 2,500 = 2,000 W. Work = 400 × 10 × 20 = 80,000 J. Time = 80,000 / 2,000 = 40 s.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">16</span><p class="gq-q">A child bounces a 100 g superball on the sidewalk. The velocity of the superball changes from 10 m/s downward to 10 m/s upward. If the contact time with the sidewalk is 0.1 s, what is the magnitude of the impulse imparted to the superball?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>2 kg·m/s</span></li>
+          <li class="gq-opt"><b>B</b><span>0</span></li>
+          <li class="gq-opt"><b>C</b><span>20 kg·m/s</span></li>
+          <li class="gq-opt"><b>D</b><span>200 kg·m/s</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Impulse = change in momentum = 0.1 × (10 - (-10)) = 0.1 × 20 = 2 kg·m/s.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">17</span><p class="gq-q">Same bounce as above. What is the magnitude of the force between the sidewalk and the superball?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>20 N</span></li>
+          <li class="gq-opt"><b>B</b><span>0</span></li>
+          <li class="gq-opt"><b>C</b><span>2 N</span></li>
+          <li class="gq-opt"><b>D</b><span>200 N</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">F = impulse / time = 2 / 0.1 = 20 N.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">18</span><p class="gq-q">A 100 kg man and 50 kg woman on ice skates stand facing each other. If the woman pushes the man backwards so that his final speed is 1 m/s, at what speed does she recoil?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>0.5 m/s</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>2 m/s</span></li>
+          <li class="gq-opt"><b>C</b><span>1.414 m/s</span></li>
+          <li class="gq-opt"><b>D</b><span>1 m/s</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Momentum is conserved: 100 × 1 = 50 × v, so v = 2 m/s.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">19</span><p class="gq-q">A bullet is shot horizontally from shoulder height (1.5 m) with an initial speed of 200 m/s. How much time elapses before the bullet hits the ground?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>0.55 s</span></li>
+          <li class="gq-opt"><b>B</b><span>0.5 s</span></li>
+          <li class="gq-opt"><b>C</b><span>0.57 s</span></li>
+          <li class="gq-opt"><b>D</b><span>0.59 s</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">t = √(2h / g) = √(2 × 1.5 / 9.8) = 0.55 s.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">20</span><p class="gq-q">A lift has a mass of 1000 kg. Calculate the tension in the cord supporting the lift if the lift is accelerating upwards at 2 m/s².</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>9.8 kN</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>11.8 kN</span></li>
+          <li class="gq-opt"><b>C</b><span>7.8 kN</span></li>
+          <li class="gq-opt"><b>D</b><span>5.8 kN</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">T = m(g + a) = 1000 × (9.8 + 2) = 11.8 kN.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">21</span><p class="gq-q">The law of conservation of momentum is applicable to both:</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>Elastic and explosive</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>Elastic and inelastic collision</span></li>
+          <li class="gq-opt"><b>C</b><span>Inelastic and explosive</span></li>
+          <li class="gq-opt"><b>D</b><span>Inelastic and perfectly plastic</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Momentum is conserved in elastic and inelastic collisions.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">22</span><p class="gq-q">Two vectors, A and B, have magnitudes 8 and 5 respectively, and the angle between them is 60°. What is the scalar product A · B?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>10</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>20</span></li>
+          <li class="gq-opt"><b>C</b><span>30</span></li>
+          <li class="gq-opt"><b>D</b><span>40</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">A · B = 8 × 5 × cos 60° = 20.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">23</span><p class="gq-q">Given that A = 3i + 4j and B = 2i - 5j, calculate A · B.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>14</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>-14</span></li>
+          <li class="gq-opt"><b>C</b><span>-26</span></li>
+          <li class="gq-opt"><b>D</b><span>26</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">(3 × 2) + (4 × -5) = 6 - 20 = -14.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">24</span><p class="gq-q">Given that A = 2i + 3j - k and B = i - 2j + 4k, determine A × B.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>10i - 9j - 7k</span></li>
+          <li class="gq-opt"><b>B</b><span>2i + 3j - k</span></li>
+          <li class="gq-opt"><b>C</b><span>8i + 6j - 5k</span></li>
+          <li class="gq-opt"><b>D</b><span>12i - 8j + 7k</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">i: (3)(4) - (-1)(-2) = 10. j: -[(2)(4) - (-1)(1)] = -9. k: (2)(-2) - (3)(1) = -7.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">25</span><p class="gq-q">A 15.0 kg load of bricks hangs from one end of a rope that passes over a small, frictionless pulley. A 28.0 kg counterweight is suspended from the other end of the rope. The system is released from rest. What is the tension in the rope while the load is moving?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>274 N</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>191 N</span></li>
+          <li class="gq-opt"><b>C</b><span>210 N</span></li>
+          <li class="gq-opt"><b>D</b><span>147 N</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">a = (28 - 15) × 9.8 / 43 = 2.96 m/s². T = 15 × (9.8 + 2.96) = 191 N.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">26</span><p class="gq-q">A 0.2 kg ball rotates at a constant speed of 6 m/s on the end of a 2 m long string. The string describes a horizontal circle. What is the centripetal acceleration of the object?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>24.3 m/s²</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>18 m/s²</span></li>
+          <li class="gq-opt"><b>C</b><span>6 m/s²</span></li>
+          <li class="gq-opt"><b>D</b><span>13.6 m/s²</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">a = v² / r = 36 / 2 = 18 m/s².</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">27</span><p class="gq-q">A car moving at the designated speed can negotiate the curve. Such a ramp is usually banked, which means that the roadway is tilted toward the inside of the curve. Suppose the designated speed for the ramp is 18.2 m/s and the radius of the curve is 40.0 m. At what angle should the curve be banked?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>40.2 degrees</span></li>
+          <li class="gq-opt"><b>B</b><span>55.2 degrees</span></li>
+          <li class="gq-opt"><b>C</b><span>35.7 degrees</span></li>
+          <li class="gq-opt"><b>D</b><span>27.6 degrees</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">tan θ = v² / (r g) = 331.24 / 392 = 0.845, so θ = 40.2°.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">28</span><p class="gq-q">A ball of mass M moving with a speed of 2 m/s hits another ball of mass 1 kg moving in the same direction with a speed of 1 m/s. If the kinetic energy of the centre of mass is 4/3 J, calculate the magnitude of M.</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt is-ans"><b>A</b><span>0.5 kg</span></li>
+          <li class="gq-opt"><b>B</b><span>0.25 kg</span></li>
+          <li class="gq-opt"><b>C</b><span>1 kg</span></li>
+          <li class="gq-opt"><b>D</b><span>2 kg</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">v_cm = (2M + 1) / (M + 1). KE_cm = ½(M + 1)v_cm² = 4/3 gives 12M² + 4M - 5 = 0, so M = 0.5 kg.</span></div>
+      </article>
+      </div></details>
+    </div>
+    </div></details>
+  </section>
+
+  <section class="ch-card gq-card" id="gst127">
+    <details class="gq-all"><summary class="gq-all-sum"><span class="gq-all-title"><h2>GST 127 areas of concentration</h2><span class="gq-all-sub">18 practice questions with answers. Tap to open</span></span><span class="gq-all-icon" aria-hidden="true"></span></summary><div class="gq-all-body">
+    <p class="ch-note">Environment and Sustainability. Answers are the ones marked on the lecturer's slides, plus key notes on your focus topics. The slides had nothing on pre-industrial or industrial evolution, so read those in your course notes. Answers tagged <strong>check</strong> are less certain.</p>
+    <div class="gq-bar"><button type="button" class="ch-act gq-toggle" aria-pressed="false">Hide answers to practise</button><a class="ch-act is-main" href="GST-127-Environment-and-Sustainability-Questions.pdf" target="_blank" rel="noopener noreferrer">Download the slides (PDF)</a></div>
+    <div class="gq-topics">
+      <details class="gq-topic"><summary><span class="gq-name">Practice questions</span><span class="gq-count">18</span></summary><div class="gq-list">
+        <article class="gq"><div class="gq-head"><span class="gq-num">1</span><p class="gq-q">Which of the following fully describes the field of environmental studies?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>An interdisciplinary studies that ascribes values to the impacts of earth degradations alone</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>Multidisciplinary studies that offer sustainable solutions to environmental issues arising from human interaction with the environment</span></li>
+          <li class="gq-opt"><b>C</b><span>An interdisciplinary studies that provides multi sectoral approaches to environmental planning</span></li>
+          <li class="gq-opt"><b>D</b><span>An interdisciplinary studies that only identifies environmental mitigations measures</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-check">check</span><span class="gq-note">This is the answer marked on the slide. Option C also sounds right, so confirm with your lecturer.</span></div>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">2</span><p class="gq-q">Which of the following best distinguishes the environment from the universe?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>The environment refers only to the Earth&#x27;s atmosphere, while the universe refers to everything beyond Earth</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>The environment refers to all conditions influencing living organisms, while the universe includes all matter and energy in existence</span></li>
+          <li class="gq-opt"><b>C</b><span>The environment includes both biotic and abiotic components, while the universe contains only abiotic matter</span></li>
+          <li class="gq-opt"><b>D</b><span>The environment is limited to human surroundings, while the universe exists only within galaxies</span></li>
+        </ul>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">3</span><p class="gq-q">Which of the following is not part of the solar system?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>Comet</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>Insolation</span></li>
+          <li class="gq-opt"><b>C</b><span>The Moon</span></li>
+          <li class="gq-opt"><b>D</b><span>Asteroids</span></li>
+        </ul>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">4</span><p class="gq-q">Why are elliptical galaxies often less visible to telescopes than spiral galaxies?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>They contain mostly gaseous matter that absorbs light</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>They emit less light because they lack young bright stars</span></li>
+          <li class="gq-opt"><b>C</b><span>They are located farther from the Milky Way</span></li>
+          <li class="gq-opt"><b>D</b><span>Their rapid rotation disperses their light</span></li>
+        </ul>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">5</span><p class="gq-q">The Exxon Valdez oil spill emphasized the need for which of the following preventive measures?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>Use of double-hull designs for oil tankers for environmental sanitation</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>Use of double-hull designs for oil tankers to prevent leakage</span></li>
+          <li class="gq-opt"><b>C</b><span>Complete ban on exploitation</span></li>
+          <li class="gq-opt"><b>D</b><span>Increased use of high-pressure hot water for cleanup</span></li>
+        </ul>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">6</span><p class="gq-q">Which of the following best explains how greenhouse gases contribute to climate change?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>They allow oxygen to enter atmosphere from the stratosphere</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>They trap heat in the Earth&#x27;s atmosphere</span></li>
+          <li class="gq-opt"><b>C</b><span>They block sunlight from reaching the Earth&#x27;s surface</span></li>
+          <li class="gq-opt"><b>D</b><span>They contribute to increase solar radiation in the troposphere</span></li>
+        </ul>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">7</span><p class="gq-q">The 1962 publication &quot;Silent Spring&quot; by Rachel Carson primarily demonstrated which principle of environmental management?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>The importance of evaluating long term air pollution on humans and animals</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>The importance of evaluating long-term ecological and health consequences of chemical pollutants</span></li>
+          <li class="gq-opt"><b>C</b><span>The importance of evaluating the implications of unwanted plants on land</span></li>
+          <li class="gq-opt"><b>D</b><span>The importance of monocultural farming</span></li>
+        </ul>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">8</span><p class="gq-q">The coordination of human mind and productivity is directly affected by coordination and concentration due to:</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>Land pollution</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>Noise pollution</span></li>
+          <li class="gq-opt"><b>C</b><span>Air pollution</span></li>
+          <li class="gq-opt"><b>D</b><span>Water pollution</span></li>
+        </ul>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">9</span><p class="gq-q">The term SIAL refers to which part of the Earth?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>Middle layer of the crust known as Mantle</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>Upper layer of the crust is rich in silica and aluminium</span></li>
+          <li class="gq-opt"><b>C</b><span>Lower layer of the crust that is rich in silica and magnesium</span></li>
+          <li class="gq-opt"><b>D</b><span>Outer layer of the core</span></li>
+        </ul>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">10</span><p class="gq-q">The SIMA layer is found:</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>Inside the inner core</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>Beneath the SIAL layer, forming the oceanic crust</span></li>
+          <li class="gq-opt"><b>C</b><span>In the continental crust</span></li>
+          <li class="gq-opt"><b>D</b><span>Within the Asthenosphere</span></li>
+        </ul>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">11</span><p class="gq-q">Which of the following minerals is most abundant in the SIAL layer?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>Basalt</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>Granite</span></li>
+          <li class="gq-opt"><b>C</b><span>Olivine</span></li>
+          <li class="gq-opt"><b>D</b><span>Peridotite</span></li>
+        </ul>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">12</span><p class="gq-q">The Universe is best distinguished from the environment by:</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>The environment includes both biotic and abiotic components, while the universe contains only abiotic matter</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>The environment refers to all conditions influencing living organisms, while the universe includes all matter and energy in existence</span></li>
+          <li class="gq-opt"><b>C</b><span>The environment includes both biotic and abiotic components, while the universe contains only biotic matter</span></li>
+          <li class="gq-opt"><b>D</b><span>The environment is limited to human surroundings, while the universe exists only within galaxies</span></li>
+        </ul>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">13</span><p class="gq-q">At the largest structural scale, the universe is organized into:</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>Galaxies, moons, and asteroids</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>Galaxy clusters, galaxies, and solar systems</span></li>
+          <li class="gq-opt"><b>C</b><span>Stars, constellations, and planets</span></li>
+          <li class="gq-opt"><b>D</b><span>Solar systems, galaxies, and planets</span></li>
+        </ul>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">14</span><p class="gq-q">The Milky Way galaxy can best be described as:</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>An irregular galaxy with no defined structure or central bulge</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>A spiral galaxy with dense center and rotating arms</span></li>
+          <li class="gq-opt"><b>C</b><span>An elliptical galaxy composed mainly of old stars and little gas</span></li>
+          <li class="gq-opt"><b>D</b><span>Outside Solar system</span></li>
+        </ul>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">15</span><p class="gq-q">According to Cullen (2017), the major criticism of the circular economy is that:</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>It is too linear in structure</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>It ignores the energy required to circulate materials</span></li>
+          <li class="gq-opt"><b>C</b><span>It relies excessively on renewable resources</span></li>
+          <li class="gq-opt"><b>D</b><span>It discourages innovation</span></li>
+        </ul>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">16</span><p class="gq-q">The Circular Economy (CE) concept, as popularized by the Ellen MacArthur Foundation, emphasizes:</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>Resources extraction and disposal</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>Regenerative use of resources through closed loops</span></li>
+          <li class="gq-opt"><b>C</b><span>Linear production and consumption</span></li>
+          <li class="gq-opt"><b>D</b><span>Expansion of fossil fuel-based industries</span></li>
+        </ul>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">17</span><p class="gq-q">In the waste management hierarchy, which of the following represents the most preferred option?</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>Landfilling</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>Source reduction</span></li>
+          <li class="gq-opt"><b>C</b><span>Energy recovery</span></li>
+          <li class="gq-opt"><b>D</b><span>Recycling</span></li>
+        </ul>
+      </article>
+        <article class="gq"><div class="gq-head"><span class="gq-num">18</span><p class="gq-q">Industrial symbiosis in Kalundborg is often cited as a classic example of industrial ecology because:</p></div>
+        <ul class="gq-opts">
+          <li class="gq-opt"><b>A</b><span>It is part of government policy</span></li>
+          <li class="gq-opt is-ans"><b>B</b><span>Companies co-locate to share by-products, energy, and water, reducing waste</span></li>
+          <li class="gq-opt"><b>C</b><span>Companies belong to the same corporation</span></li>
+          <li class="gq-opt"><b>D</b><span>Companies co-locate to share by-products, energy, and water, reducing waste</span></li>
+        </ul>
+        <div class="gq-extra"><span class="gq-note">Options B and D read the same on the slide. B is the one marked.</span></div>
+      </article>
+      </div></details>
+      <details class="gq-topic"><summary><span class="gq-name">Key notes from the slides</span><span class="gq-count">6</span></summary><div class="gq-list">
+        <article class="gq"><p class="gq-plain"><strong>Renewable energy:</strong> naturally replenished sources. Solar, wind, hydropower, geothermal, biomass, tidal and wave. Benefits: cuts greenhouse emissions, helps slow global warming, reduces air pollution, protects ecosystems, improves energy security, creates jobs, spurs innovation and improves public health.</p></article>
+        <article class="gq"><p class="gq-plain"><strong>Non-renewable energy:</strong> finite energy from the earth that exists in limited quantities. Fossil fuels (coal, natural gas, crude oil), nuclear energy (uranium, thorium) and oil sands (oil shale).</p></article>
+        <article class="gq"><p class="gq-plain"><strong>Industrial ecology:</strong> shifts industrial processes from linear to closed loop systems. Popularized by Frosch and Gallopoulos. The output of one industry becomes the input of another, which optimises resources, reduces raw material use and pollution, and saves waste treatment. Kalundborg is the classic example.</p></article>
+        <article class="gq"><p class="gq-plain"><strong>Circular economy:</strong> brought forward by the Ellen MacArthur Foundation. A regenerative system that minimises resources, waste, emissions and energy leakage by slowing, closing and narrowing material and energy loops through long lasting design, maintenance, repair, reuse, recycling, refurbishing and remanufacturing.</p></article>
+        <article class="gq"><p class="gq-plain"><strong>Carbon capture and storage (CCS):</strong> trapping carbon dioxide at its source before it is released into the atmosphere, then either using it for other industrial purposes or storing it safely and permanently deep underground.</p></article>
+        <article class="gq"><p class="gq-plain"><strong>Classes of environmental toxicants:</strong> carcinogens, mutagens, neurotoxins and teratogens.</p></article>
+      </div></details>
+    </div>
+    </div></details>
   </section>
 
   <section class="ch-card gq-card" id="cos101">
@@ -1079,4 +2081,5 @@ const d3={timeFormat:(f)=>{const D=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],M
 <script>
 (function(){document.querySelectorAll('.gq-card').forEach(function(s){var b=s.querySelector('.gq-toggle');if(!b)return;b.addEventListener('click',function(){var hid=s.classList.toggle('is-hidden');b.setAttribute('aria-pressed',hid?'true':'false');b.textContent=hid?'Show answers':'Hide answers to practise';});});})();
 </script>
+<script>(function(){function o(){var h=location.hash.slice(1);if(!h)return;var e=document.getElementById(h);if(!e)return;var d=e.querySelector&&e.querySelector("details.gq-all");if(d){d.open=true;setTimeout(function(){e.scrollIntoView()},0);}}window.addEventListener("hashchange",o);document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a.aoc-file");if(a){setTimeout(o,0);}});o();})();</script>
 </body></html>

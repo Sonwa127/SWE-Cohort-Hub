@@ -48,7 +48,15 @@ html,body{margin:0}body{background:var(--color-bg);color:var(--color-fg);padding
 .gq-card .gq-note{color:var(--color-fg-muted)}
 #cos101{border-top-color:var(--c-blue)}#cos101 h2{color:var(--c-blue)}
 #cos101 .gq-topic summary{background:var(--c-blue-bg);color:var(--c-blue)}#cos101 .gq-count{background:var(--c-blue)}#cos101 .gq-num{background:var(--c-blue-bg);color:var(--c-blue)}#cos101 .gq-all-icon{background:var(--c-blue)}
-</style></head><body>
+</style><style id="aoc-css">
+#aoc .aoc-list{display:grid;gap:.75rem;margin:.75rem 0 0;padding:0;list-style:none}
+#aoc .aoc-item{border:1px solid var(--c-border,rgba(128,128,128,.3));border-radius:12px;padding:.8rem 1rem;min-width:0}
+#aoc .aoc-item h3{margin:0 0 .25rem;font-size:1rem}
+#aoc .aoc-item p{margin:.2rem 0}
+#aoc .aoc-item ul{margin:.3rem 0 .2rem 1.1rem;padding:0}
+#aoc .aoc-file{display:inline-block;margin-top:.35rem;font-weight:600;color:var(--c-blue,#2563eb)}
+</style>
+</head><body>
 <style>
   .ch { max-width: 72rem; margin-inline: auto; display: grid; gap: var(--cds-gap-lg); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
   .ch * { box-sizing: border-box; }
@@ -198,6 +206,18 @@ html,body{margin:0}body{background:var(--color-bg);color:var(--color-fg);padding
         <tbody></tbody>
       </table>
     </div>
+  </section>
+
+  <section class="ch-card" id="aoc">
+    <h2>Exam areas of concentration</h2>
+    <p class="ch-note">What your lecturers said to focus on. Study these first.</p>
+    <ul class="aoc-list">
+      <li class="aoc-item"><h3>STA 111 Descriptive Statistics</h3><p>Weeks 1 to 9.</p></li>
+      <li class="aoc-item"><h3>PHY 101 General Physics I</h3><p>Weeks 1 to 5 and week 8.</p><a class="aoc-file" href="PHY-101-Revision-Nov-2026.pdf" target="_blank" rel="noopener noreferrer">Revision slides (PDF)</a></li>
+      <li class="aoc-item"><h3>PHY 107 General Practical Physics I</h3><p>Weeks 1, 2, 3, 6, 10 and 12.</p><p>The instructor stressed uncertainty and error analysis.</p></li>
+      <li class="aoc-item"><h3>MTH 101 Elementary Mathematics I</h3><p>60 exam preparation questions.</p><a class="aoc-file" href="MTH-101-Exam-Preparation-60-Questions.pdf" target="_blank" rel="noopener noreferrer">Question slides (PDF)</a></li>
+      <li class="aoc-item"><h3>GST 127 Environment and Sustainability</h3><ul><li>Renewable and non-renewable energy</li><li>Pre-industrial evolution</li><li>Industrial evolution</li><li>Industrial ecology and the closed loop idea</li><li>Environmental hazards: read about carcinogens, mutagens and similar</li></ul><a class="aoc-file" href="GST-127-Environment-and-Sustainability-Questions.pdf" target="_blank" rel="noopener noreferrer">Question slides (PDF)</a></li>
+    </ul>
   </section>
 
   <section class="ch-card gq-card" id="cos101">

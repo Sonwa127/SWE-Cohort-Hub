@@ -56,12 +56,10 @@ html,body{margin:0}body{background:var(--color-bg);color:var(--color-fg);padding
 #gst127 .gq-topic summary{background:var(--c-rose-bg);color:var(--c-rose)}#gst127 .gq-count{background:var(--c-rose)}#gst127 .gq-num{background:var(--c-rose-bg);color:var(--c-rose)}#gst127 .gq-all-icon{background:var(--c-rose)}
 .gq-plain{margin:0;font-weight:400;line-height:1.5}.gq-plain strong{font-weight:700}
 </style><style id="aoc-css">
-#aoc .aoc-list{display:grid;gap:.75rem;margin:.75rem 0 0;padding:0;list-style:none}
-#aoc .aoc-item{border:1px solid var(--c-border,rgba(128,128,128,.3));border-radius:12px;padding:.8rem 1rem;min-width:0}
-#aoc .aoc-item h3{margin:0 0 .25rem;font-size:1rem}
-#aoc .aoc-item p{margin:.2rem 0}
-#aoc .aoc-item ul{margin:.3rem 0 .2rem 1.1rem;padding:0}
-#aoc .aoc-file{display:inline-block;margin-top:.35rem;font-weight:600;color:var(--c-blue,#2563eb)}
+#aoc{border-top-color:var(--c-violet)}#aoc h2{color:var(--c-violet)}
+#aoc .gq-topic summary{background:var(--c-violet-bg);color:var(--c-violet)}#aoc .gq-all-icon{background:var(--c-violet)}
+#aoc .aoc-body{padding:.5rem .8rem}#aoc .aoc-body p{margin:.3rem 0}#aoc .aoc-body ul{margin:.3rem 0 .3rem 1.1rem;padding:0}
+#aoc .aoc-file{font-weight:600;color:var(--c-violet)}
 </style>
 </head><body>
 <style>
@@ -215,16 +213,17 @@ html,body{margin:0}body{background:var(--color-bg);color:var(--color-fg);padding
     </div>
   </section>
 
-  <section class="ch-card" id="aoc">
-    <h2>Exam areas of concentration</h2>
-    <p class="ch-note">What your lecturers said to focus on. Study these first.</p>
-    <ul class="aoc-list">
-      <li class="aoc-item"><h3>STA 111 Descriptive Statistics</h3><p>Weeks 1 to 9.</p></li>
-      <li class="aoc-item"><h3>PHY 101 General Physics I</h3><p>Weeks 1 to 5 and week 8.</p><a class="aoc-file" href="#phy101">Questions and answers</a></li>
-      <li class="aoc-item"><h3>PHY 107 General Practical Physics I</h3><p>Weeks 1, 2, 3, 6, 10 and 12.</p><p>The instructor stressed uncertainty and error analysis.</p></li>
-      <li class="aoc-item"><h3>MTH 101 Elementary Mathematics I</h3><p>60 exam preparation questions.</p><a class="aoc-file" href="#mth101">Questions and answers</a></li>
-      <li class="aoc-item"><h3>GST 127 Environment and Sustainability</h3><ul><li>Renewable and non-renewable energy</li><li>Pre-industrial evolution</li><li>Industrial evolution</li><li>Industrial ecology and the closed loop idea</li><li>Environmental hazards: read about carcinogens, mutagens and similar</li></ul><a class="aoc-file" href="#gst127">Questions and answers</a></li>
-    </ul>
+  <section class="ch-card gq-card" id="aoc">
+    <details class="gq-all"><summary class="gq-all-sum"><span class="gq-all-title"><h2>Exam areas of concentration</h2><span class="gq-all-sub">What to focus on for each course. Tap to open</span></span><span class="gq-all-icon" aria-hidden="true"></span></summary><div class="gq-all-body">
+    <p class="ch-note">What your lecturers said to focus on. Study these first. Tap a course to see its topics.</p>
+    <div class="gq-topics">
+      <details class="gq-topic"><summary><span class="gq-name">STA 111 Descriptive Statistics</span></summary><div class="gq-list"><div class="aoc-body"><p>Weeks 1 to 9.</p></div></div></details>
+      <details class="gq-topic"><summary><span class="gq-name">PHY 101 General Physics I</span></summary><div class="gq-list"><div class="aoc-body"><p>Weeks 1 to 5 and week 8.</p><p><a class="aoc-file" href="#phy101">Questions and answers</a></p></div></div></details>
+      <details class="gq-topic"><summary><span class="gq-name">PHY 107 General Practical Physics I</span></summary><div class="gq-list"><div class="aoc-body"><p>Weeks 1, 2, 3, 6, 10 and 12.</p><p>The instructor stressed uncertainty and error analysis.</p></div></div></details>
+      <details class="gq-topic"><summary><span class="gq-name">MTH 101 Elementary Mathematics I</span></summary><div class="gq-list"><div class="aoc-body"><p>60 exam preparation questions.</p><p><a class="aoc-file" href="#mth101">Questions and answers</a></p></div></div></details>
+      <details class="gq-topic"><summary><span class="gq-name">GST 127 Environment and Sustainability</span></summary><div class="gq-list"><div class="aoc-body"><ul><li>Renewable and non-renewable energy</li><li>Pre-industrial evolution</li><li>Industrial evolution</li><li>Industrial ecology and the closed loop idea</li><li>Environmental hazards: read about carcinogens, mutagens and similar</li></ul><p><a class="aoc-file" href="#gst127">Questions and answers</a></p></div></div></details>
+    </div>
+    </div></details>
   </section>
 
   <section class="ch-card gq-card" id="mth101">

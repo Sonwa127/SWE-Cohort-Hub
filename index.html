@@ -59,6 +59,20 @@ html,body{margin:0}body{background:var(--color-bg);color:var(--color-fg);padding
 #phy107 .gq-topic summary{background:var(--c-green-bg);color:var(--c-green)}#phy107 .gq-count{background:var(--c-green)}#phy107 .gq-num{background:var(--c-green-bg);color:var(--c-green)}#phy107 .gq-all-icon{background:var(--c-green)}
 #gst121{border-top-color:var(--c-amber)}#gst121 h2{color:var(--c-amber)}
 #gst121 .gq-topic summary{background:var(--c-amber-bg);color:var(--c-amber)}#gst121 .gq-count{background:var(--c-amber)}#gst121 .gq-all-icon{background:var(--c-amber)}
+.gq-card.is-hidden .gq-opt{cursor:pointer}
+.gq-card.is-hidden .gq.is-done .gq-opt{cursor:default}
+.gq-card.is-hidden .gq-opt.is-ans:not(.is-right){background:transparent;border-color:var(--color-border-line);color:inherit;font-weight:400}
+.gq-card.is-hidden .gq-opt.is-ans:not(.is-right) b{color:var(--color-fg-muted)}
+.gq-card.is-hidden .gq-opt.is-ans:not(.is-right)::after{content:none}
+.gq-card.is-hidden .gq-opt.is-right{background:var(--c-green-bg);border-color:var(--c-green);color:var(--c-green);font-weight:600}
+.gq-card.is-hidden .gq-opt.is-right b{color:var(--c-green)}
+.gq-card.is-hidden .gq-opt.is-right::after{content:"\2713";margin-left:auto;padding-left:.5rem}
+.gq-card.is-hidden .gq-opt.is-wrong{background:var(--c-rose-bg);border-color:var(--c-rose);color:var(--c-rose);font-weight:600}
+.gq-card.is-hidden .gq-opt.is-wrong b{color:var(--c-rose)}
+.gq-card.is-hidden .gq-opt.is-wrong::after{content:"\2715";margin-left:auto;padding-left:.5rem}
+.gq-card.is-hidden .gq.is-done .gq-extra{display:flex}
+.gq-fb{margin:.5rem 0 0;font-weight:700}.gq-fb.is-right{color:var(--c-green)}.gq-fb.is-wrong{color:var(--c-rose)}
+.gq-hint{display:none;margin:.5rem 0 0;font-size:.85rem;color:var(--color-fg-muted)}.gq-card.is-hidden .gq-hint{display:block}
 </style><style id="aoc-css">
 #aoc{border-top-color:var(--c-violet)}#aoc h2{color:var(--c-violet)}
 #aoc .gq-topic summary{background:var(--c-violet-bg);color:var(--c-violet)}#aoc .gq-all-icon{background:var(--c-violet)}
@@ -1228,7 +1242,7 @@ html,body{margin:0}body{background:var(--color-bg);color:var(--color-fg);padding
   <section class="ch-card gq-card" id="phy107">
     <details class="gq-all"><summary class="gq-all-sum"><span class="gq-all-title"><h2>PHY 107 live lesson questions</h2><span class="gq-all-sub">24 practice questions with answers. Tap to open</span></span><span class="gq-all-icon" aria-hidden="true"></span></summary><div class="gq-all-body">
     <p class="ch-note">General Practical Physics I. The questions from the live lesson, with answers worked out. Uncertainty and error analysis was the lecturer's stress, so most of these are on that. The slides skip question 2. Answers tagged <strong>check</strong> are less certain.</p>
-    <div class="gq-bar"><button type="button" class="ch-act gq-toggle" aria-pressed="false">Hide answers to practise</button></div>
+    <div class="gq-bar"><button type="button" class="ch-act gq-toggle" aria-pressed="false">Hide answers to practise</button><a class="ch-act is-main" href="PHY-107-Live-Lesson-Questions.pdf" target="_blank" rel="noopener noreferrer">Download the slides (PDF)</a></div>
     <div class="gq-topics">
       <details class="gq-topic"><summary><span class="gq-name">Live lesson questions</span><span class="gq-count">24</span></summary><div class="gq-list">
         <article class="gq"><div class="gq-head"><span class="gq-num">1</span><p class="gq-q">When plotting a best-fit line y = mx + c using manual graphical analysis, how should error bars on individual data points (x1, y1) be used to estimate the uncertainty in slope Δm?</p></div>
@@ -1448,6 +1462,7 @@ html,body{margin:0}body{background:var(--color-bg);color:var(--color-fg);padding
   <section class="ch-card gq-card" id="gst121">
     <details class="gq-all"><summary class="gq-all-sum"><span class="gq-all-title"><h2>GST 121 lecture notes</h2><span class="gq-all-sub">Library, study skills and ICT. Tap to open</span></span><span class="gq-all-icon" aria-hidden="true"></span></summary><div class="gq-all-body">
     <p class="ch-note">Use of Library, Study Skills and ICT. Notes taken from the live lesson slides. The slides cover the library, referencing and plagiarism parts. They did not include the ICT and computer parts, so use your course notes for those.</p>
+    <div class="gq-bar"><a class="ch-act is-main" href="GST-121-Live-Lesson-Slides.pdf" target="_blank" rel="noopener noreferrer">Download the slides (PDF)</a></div>
     <div class="gq-topics">
       <details class="gq-topic"><summary><span class="gq-name">Key notes from the slides</span><span class="gq-count">13</span></summary><div class="gq-list">
         <article class="gq"><p class="gq-plain"><strong>Learning objectives:</strong> explain the concept, functions and types of libraries; locate and retrieve information using library tools and catalogues; use classification systems and call numbers; apply proper citation and referencing; demonstrate academic integrity by avoiding plagiarism; explain ICT and information systems; describe the computer and computer data processing; know the advantages and disadvantages of the computer system.</p></article>
@@ -2325,7 +2340,27 @@ const d3={timeFormat:(f)=>{const D=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],M
 })();
 </script>
 <script>
-(function(){document.querySelectorAll('.gq-card').forEach(function(s){var b=s.querySelector('.gq-toggle');if(!b)return;b.addEventListener('click',function(){var hid=s.classList.toggle('is-hidden');b.setAttribute('aria-pressed',hid?'true':'false');b.textContent=hid?'Show answers':'Hide answers to practise';});});})();
+(function(){
+document.querySelectorAll('.gq-card').forEach(function(s){
+  var b=s.querySelector('.gq-toggle');
+  function reset(){s.querySelectorAll('.gq.is-done').forEach(function(a){a.classList.remove('is-done');var f=a.querySelector('.gq-fb');if(f)f.remove();a.querySelectorAll('.is-right,.is-wrong').forEach(function(o){o.classList.remove('is-right','is-wrong');});});}
+  if(b){
+    var bar=b.parentNode;var hint=document.createElement('p');hint.className='gq-hint';hint.textContent='Tap an answer to see if you are right.';bar.parentNode.insertBefore(hint,bar.nextSibling);
+    b.addEventListener('click',function(){var hid=s.classList.toggle('is-hidden');b.setAttribute('aria-pressed',hid?'true':'false');b.textContent=hid?'Show answers':'Hide answers to practise';reset();});
+  }
+  s.addEventListener('click',function(ev){
+    if(!s.classList.contains('is-hidden'))return;
+    var li=ev.target.closest&&ev.target.closest('.gq-opt');if(!li)return;
+    var art=li.closest('.gq');if(!art||art.classList.contains('is-done'))return;
+    var right=art.querySelector('.gq-opt.is-ans');if(!right)return;
+    art.classList.add('is-done');
+    var fb=document.createElement('p');fb.className='gq-fb';
+    if(li===right){li.classList.add('is-right');fb.classList.add('is-right');fb.textContent='Correct!';}
+    else{li.classList.add('is-wrong');right.classList.add('is-right');fb.classList.add('is-wrong');fb.textContent='Not quite. The answer is '+right.querySelector('b').textContent+'.';}
+    art.querySelector('.gq-opts').insertAdjacentElement('afterend',fb);
+  });
+});
+})();
 </script>
 <script>(function(){function o(){var h=location.hash.slice(1);if(!h)return;var e=document.getElementById(h);if(!e)return;var d=e.querySelector&&e.querySelector("details.gq-all");if(d){d.open=true;setTimeout(function(){e.scrollIntoView()},0);}}window.addEventListener("hashchange",o);document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a.aoc-file");if(a){setTimeout(o,0);}});o();})();</script>
 </body></html>

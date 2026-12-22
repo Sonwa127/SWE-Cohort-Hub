@@ -2485,6 +2485,7 @@ const d3={timeFormat:(f)=>{const D=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],M
     const rows = load('exams', table.parentElement);
     if (!rows) return;
     const items = rows.slice().sort((a, b) => (a.date + a.start).localeCompare(b.date + b.start));
+    $('#exams').hidden = !items.some((r) => daysTo(parse(r.date)) >= 0);
     table.tBodies[0].replaceChildren(...items.map((r) => {
       const tr = mk('tr');
       tr.dataset.key = r.id;
